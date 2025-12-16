@@ -1,0 +1,31 @@
+:root{
+    --primary-color: #B08968;
+    --secondary-color: #FFF7F0;
+    --background-color: #EDE0D4;
+    --text-color: #7F5539;
+    --text-secondary-color: #b1b1b1;
+}
+
+* {
+    font-family: "Dongle", sans-serif;
+}
+
+.primary-color{
+    background-color: var(--primary-color);
+}
+
+.secondary-color{
+    background-color: var(--secondary-color);
+}
+
+.background-color{
+    background-color: var(--background-color);
+}
+
+.text-color{
+    color: var(--text-color);
+}
+
+.text-secondary-color{
+    color: var(--text-secondary-color);
+}

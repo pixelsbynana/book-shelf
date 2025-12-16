@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dongle:wght@400;700&display=swap" rel="stylesheet"> 
+    <title>Bookshelfie - Home</title>
+</head>
+<body>
+    <header class="background-color flex justify-center">
+        <h2 class="text-5xl font-bold text-center text-color mt-2">Bookshelfie</h2>
+    </header>
+    <div class="min-h-screen flex items-start justify-center background-color"> 
+        <div class="background-color p-8 rounded w-full max-w-md">
+            <el-dropdown class="inline-block">
+                <button class="cursor-pointer inline-flex w-full items-center justify-center gap-x-1 rounded-md background-color px-0 py-2 text-3xl text-color">
+                    SHELF
+                    <svg viewBox="0 0 20 20" fill="currentColor" data-slot="icon" aria-hidden="true" class="-mr-1 size-5 text-color">
+                    <path d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" fill-rule="evenodd" />
+                    </svg>
+                </button>
+
+                <el-menu anchor="bottom end" popover class="w-56 origin-top-right rounded-md secondary-color shadow-lg transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in">
+                    <div class="py-1">
+                    <a href="#" class="block px-4 py-2 text-2xl text-color focus:bg-orange-100 focus:outline-hidden">Want to read</a>
+                    <a href="#" class="block px-4 py-2 text-2xl text-color focus:bg-orange-100 focus:outline-hidden">Currently reading</a>
+                    <a href="#" class="block px-4 py-2 text-2xl text-color focus:bg-orange-100 focus:outline-hidden">Finished</a>
+                    <a href="#" class="block px-4 py-2 text-2xl text-color focus:bg-orange-100 focus:outline-hidden">Did not finish</a>
+                    </div>
+                </el-menu>
+                </el-dropdown>
+            <form class="w-full mb-4" role="search" aria-label="Book search">
+                <div class="relative">
+                    <img src="./assets/search-icon.svg" alt="" class="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5">
+                    <input
+                        id="searchInput"
+                        type="search"
+                        placeholder="Search by title or author"
+                        class="w-full rounded-full px-4 py-2 pl-12 text-2xl text-color secondary-color placeholder:opacity-70 focus:outline-none focus:ring-2 focus:ring-text-color"
+                    />
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
